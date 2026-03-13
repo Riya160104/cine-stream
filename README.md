@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CineStream 
 
-## Getting Started
+CineStream is a movie discovery web application built with **Next.js** and **TMDB API**.  
+It allows users to browse popular movies, view ratings, release dates, and explore detailed information about each movie.
 
-First, run the development server:
+This project was built as part of my learning journey in **Next.js, React, and API integration**.
 
-```bash
+
+## Features
+
+- Browse **popular movies**
+- View **movie details page**
+- Movie cards with:
+  - Poster
+  - Title
+  - Release year
+  - Rating
+- Responsive grid layout
+- Clean and modern UI using **Tailwind CSS**
+- Dynamic routing for movie details
+
+
+## 🛠 Tech Stack
+
+- **Next.js (App Router)**
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **Axios**
+- **TMDB API**
+
+
+## Project Structure
+
+
+cine-stream-next
+│
+├── app
+│ ├── movie
+│ │ └── [id]
+│ │ └── page.tsx
+│ ├── globals.css
+│ ├── layout.tsx
+│ └── page.tsx
+│
+├── components
+│ ├── MovieCard.tsx
+│ ├── LoadMore.tsx
+│ ├── Navbar.tsx
+│ └── SearchBar.tsx
+│
+├── lib
+│ └── tmdb.ts
+│
+│
+├── public
+│
+└── README.md
+
+
+## Setup Instructions
+
+### Clone the repository
+
+
+git clone https://github.com/your-username/cine-stream-next.git
+
+cd cine-stream-next
+
+
+### 2️⃣ Install dependencies
+
+
+npm install
+
+
+
+### Add environment variables
+
+Create a `.env.local` file:
+
+
+NEXT_PUBLIC_TMDB_KEY=your_tmdb_api_key
+
+
+You can get the API key from:  
+https://www.themoviedb.org/
+
+---
+
+### Run the development server
+
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+http://localhost:3000
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📚What I Learned
 
-## Deploy on Vercel
+While building this project I practiced:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Next.js App Router
+- Dynamic routing
+- API integration
+- Component-based architecture
+- TypeScript interfaces
+- UI building with Tailwind
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+##  Acknowledgements
+
+Movie data provided by **TMDB API**.
